@@ -1,0 +1,2 @@
+from .welfare_rules import generate as generate_welfare_rules_pdf
+from .contribution_report import generate as generate_contribution_report_pdf
